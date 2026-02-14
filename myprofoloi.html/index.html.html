@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمد راني | أستاذ، مبرمج، ورائد أعمال</title>
+    <!-- خط القاهرة من جوجل -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <!-- مكتبة الأيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #28a745;
+            --dark-color: #1a1a1a;
+            --light-color: #f8f9fa;
+            --accent-color: #ffd700;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        /* الهيدر */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); /* خلفية رياضية تقنية */
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            max-width: 800px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+
+        /* الأقسام */
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 80px;
+            height: 4px;
+            background: var(--primary-color);
+            position: absolute;
+            bottom: -10px;
+            right: 50%;
+            transform: translateX(50%);
+        }
+
+        /* من أنا */
+        .about-container {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-text h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* المشاريع */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            border-top: 5px solid var(--primary-color);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card i {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        /* المهارات */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .skill-badge {
+            background: #fff;
+            padding: 10px 25px;
+            border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            font-weight: bold;
+            color: var(--dark-color);
+            border: 1px solid #eee;
+        }
+
+        /* التواصل */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 50px 10% 20px;
+            text-align: center;
+        }
+
+        .social-links {
+            margin-bottom: 30px;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            opacity: 0.7;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+        }
+
+        /* استجابة للهاتف */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            header p { font-size: 1.1rem; }
+            section { padding: 50px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم الهيرو -->
+    <header>
+        <h1>محمد راني</h1>
+        <p>أستاذ تربية بدنية | مبرمج تطبيقات ومواقع | مؤسس شركة NADI</p>
+        <p style="font-size: 1.2rem; opacity: 0.9;">من قلب الأغواط.. نبتكر لنرتقي بالرياضة والصحة رقمياً</p>
+        <a href="#projects" class="btn">مشاهدة أعمالي</a>
+    </header>
+
+    <!-- قسم من أنا -->
+    <section id="about">
+        <h2 class="section-title">من هو محمد راني؟</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <h3>تكامل العقل والجسد</h3>
+                <p>أنا أستاذ تربية بدنية ورياضية في الأغواط، جمعت بين شغف الرياضة الميدانية وعشق البرمجة والتقنية. أؤمن أن المستقبل يكمن في رقمنة الصحة وتسهيل ممارسة الرياضة للجميع.</p>
+                <p>بصفتي مبرمجاً وصاحب شركة <strong>NADI</strong>، أعمل على تحويل التحديات الصحية إلى حلول تقنية مبتكرة تخدم المجتمع الجزائري والعربي.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المشاريع -->
+    <section id="projects" style="background-color: #eee;">
+        <h2 class="section-title">مشاريع رائدة</h2>
+        <div class="projects-grid">
+            <!-- مشروع السوار -->
+            <div class="card">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <h3>سوار Pulse الطبي</h3>
+                <p>ابتكار تقني ذكي لمراقبة العلامات الحيوية، يهدف إلى توفير بيانات صحية دقيقة تساعد المستخدمين في الحفاظ على صحتهم وتنبيههم للمخاطر الصحية قبل وقوعها.</p>
+            </div>
+            <!-- مشروع تطبيق Nadi -->
+            <div class="card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>تطبيق NADI الرياضي</h3>
+                <p>منصتي الرقمية المتكاملة التي تجمع بين خبرتي في التدريب الرياضي وقدراتي البرمجية. التطبيق رفيقك المثالي لتحقيق اللياقة البدنية والالتزام بنمط حياة صحي.</p>
+            </div>
+            <!-- شركة نادي -->
+            <div class="card">
+                <i class="fa-solid fa-building"></i>
+                <h3>شركة NADI التقنية</h3>
+                <p>مؤسسة طموحة انطلقت من الأغواط لتكون رائدة في تطوير البرمجيات والأنظمة الذكية التي تدمج بين التكنولوجيا والتربية البدنية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المهارات -->
+    <section id="skills">
+        <h2 class="section-title">مهاراتي وتخصصاتي</h2>
+        <div class="skills-container">
+            <div class="skill-badge">البرمجة (Full-Stack)</div>
+            <div class="skill-badge">تطوير تطبيقات الموبايل</div>
+            <div class="skill-badge">التدريب والتربية البدنية</div>
+            <div class="skill-badge">ريادة الأعمال</div>
+            <div class="skill-badge">تقنيات الـ IoT الطبية</div>
+            <div class="skill-badge">إدارة المشاريع</div>
+            <div class="skill-badge">التحليل الحركي</div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <footer id="contact">
+        <h2 style="margin-bottom: 20px;">دعنا نصنع المستقبل معاً</h2>
+        <p style="margin-bottom: 30px;">سواء كنت تبحث عن تعاون تقني أو استشارة رياضية، أنا هنا دائماً.</p>
+        
+        <div class="social-links">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+
+        <div class="copyright">
+            <p>جميع الحقوق محفوظة &copy; 2024 | محمد راني - شركة NADI</p>
+            <p>الأغواط، الجزائر</p>
+        </div>
+    </footer>
+
+    <script>
+        // سكرول ناعم عند الضغط على الأزرار
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
